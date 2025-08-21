@@ -1,0 +1,333 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;}
+
+body{
+    background-image: url(carrinho.png);
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    grid-template-columns: 90px 1fr;
+    overflow-x: hidden;
+  max-height: 110%;}
+
+.cabecalho{
+    background-color: white;
+    display: flex; 
+    justify-content: space-between;
+    justify-items: center;
+    align-items: flex-start; 
+    width: 100%;
+    height: 10vh;
+}
+
+#marca{
+    width: 5%;
+    height: 5vh;
+    position: relative;
+    left: 10%;
+    bottom: 40%;
+}    
+
+#carrinho{
+    position: relative;
+    left:27%;
+    top: 25%
+}
+
+#conta{
+    position: relative;
+    right: 2%;
+    top: 25%
+}
+
+.menu {position: absolute;
+    top: 0;
+    left: -300px;
+    width: 260px;
+    height: 100vh;
+    background: white;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    transition: left 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    z-index: 999;
+  }
+  
+  .lista {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+  }
+  
+  .checkbox {
+    position: absolute;
+    width: 90px;
+    height: 100px;
+    opacity: 0;
+    cursor: pointer;
+    z-index: 9999;}
+  
+  
+  .checkbox:checked + .menu {
+    left: 0;
+  }
+  
+  .lista li {
+    margin: 15px 0;
+    line-height: 145px;
+  }
+  
+  .lista a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 25px;
+    font-weight: bold;
+    transition: 0.2s;
+  font-family:  Arial, sans-serif;}
+  
+  
+  .lista a:hover,
+  .lista a.active {
+    color: #53a536;
+  }
+  
+  
+  
+  .menu footer {
+    text-align: center;
+    font-size: 12px;
+    color: #999;
+  }
+  
+  .lista {
+    margin-bottom: 10px;
+  }
+  
+  .lista i {
+    margin: 0 5px;
+    cursor: pointer;
+  }
+  
+  .logo2 {margin-left: 50%;
+  background-color: #3a2df5;
+  width: 38%;}
+  
+  #menu-btn {position: absolute;
+  width: 200px;
+  height: 200px;}
+
+  
+  .logo {position: absolute;
+  top: 0;
+  right: 0px;
+  width: 180px;
+  height: 90px;
+  padding: 0;
+  display: flex;}
+  
+  .l1 {color: white;
+  margin-left: 25%;
+  margin-top: 15%;
+  font-weight: 600;
+  font-size: 28px;
+  }
+  .asd {display: flex;}
+  
+  .colorib {color: white;
+  margin-top: 30px;
+  margin-left: 30px;}
+  .tela {display: flex;}
+  
+  .item {flex-grow: 1;
+  background-size: cover;
+  background-position: center;
+  background-color: rgba(0, 0, 0, 0.6);
+  background-blend-mode: multiply;
+  transition: 0.4s;}
+  .item:hover {flex-grow: 6;
+  background-color: transparent;}
+  
+  
+  .bloco {
+  width: 100%;
+  height: 10%;
+  position: absolute;
+  top: 0;
+  left: 0;}
+  
+  .face1 {
+      cursor: pointer;}
+      .tt1{
+          cursor: pointer;}
+      .insta1 {
+          cursor: pointer;
+      }
+      .in1 {
+          cursor: pointer;
+      }
+
+      .icones{
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .rodape{
+        width: 100%;
+        height: 10%;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        background-image: url(footer.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        margin-top: 33%;
+        position: relative;
+      }
+
+      .logof{
+          margin-top: 2.3%;
+      }
+
+      .dados1{
+        margin-top: 7.5%;
+        font-size: 20px;
+      }
+
+      .dados2{
+        margin-top: 15%;
+        margin-left: -100%;
+        font-size: 20px;
+      }
+
+      .linksfooter{
+        text-align: center;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        height: 95%;
+        margin-top: 8.5%;
+      }
+
+      .linksfooter>a>img{
+        width: 100%;
+        height: 95%;
+      }
+
+      .linksfooter>a{
+        width: 50%;
+        height: 45%;
+       
+      }
+
+      /*iuawgfyuawgfagyuifgawgfuigfuguyfagfgaia*/
+
+ .imggrade>img{
+  position: relative;
+  width: 10.8%;
+  height: 11.8%;
+  margin-top: -30%;
+  padding-bottom: 0.4%;
+}
+
+.gradeitens{
+  margin-left: 0.3%;
+  padding-top: 5%;
+}
+
+.produtonome{
+  font-size: 27px;
+  margin-top: -9%;
+  margin-left: 13.2%;
+  font-family: serif;
+}
+
+.produtopreco{
+  margin-top: 1%;
+  margin-left: 1;
+  font-family: serif;
+}
+
+.gradeitens>img{
+  padding-top: 2%;
+  width: 51%;
+}
+
+.numero{
+    font-size: 51px;
+    color: #5B327A;
+}
+
+.precovista{
+    font-size: 27px;
+  margin-left: 16%;
+  margin-top: -2%;
+  color: #5B327A;
+  font-weight: bold;
+}
+
+.imggrade2>img{
+  width: 6.8%;
+  height: 7.8%;
+  margin-top: -25%;
+  margin-left: 2%;
+}
+
+.gradeitens2{
+  padding-top: 5%;
+  margin-top: 4%;
+}
+
+.gradeitens2>img{
+  width: 51%;
+}
+
+.remover2{
+    width: 8% ;
+    height: 5%;
+    cursor: pointer;
+    margin-left: 52.1%;
+    margin-top: 14.5%;
+}
+
+.remover1{
+    width: 8% ;
+    height: 5%;
+    cursor: pointer;
+    margin-left: 52.1%;
+    margin-top: -17.2%;
+}
+
+.comprarbtn{
+    width: 15%;
+    height: 9%;
+    cursor: pointer;
+    margin-left: 74.7%;
+    margin-top: 2.5%;
+}
+
+.precos{
+    margin-left: 78.1%;
+    margin-top: -34.5%;
+    font-size: 32px;
+}
+
+.preco1{
+    margin-bottom: 16.3%;
+}
+
+.taxa{
+    margin-left: 64%;
+    margin-top: 3.5%;
+    font-size: 32px;
+    text-align: center;
+}
+
+.total{
+    margin-left: 64%;
+    margin-top: 3.5%;
+    font-size: 40px;
+    text-align: center;
+    color: #5B327A;
+}

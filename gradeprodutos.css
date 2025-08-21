@@ -1,0 +1,291 @@
+*{margin: 0;
+    padding: 0;
+    box-sizing: border-box;}
+
+    .cabecalho{
+        background-color: white;
+        display: flex; 
+        justify-content: space-between;
+        justify-items: center;
+        align-items: flex-start; 
+        width: 100%;
+        height: 10vh;
+    }
+    
+    #marca{
+        width: 5%;
+        height: 5vh;
+        position: relative;
+        left: 10%;
+        bottom: 40%;
+    }    
+    
+    #carrinho{
+        position: relative;
+        left:27%;
+        top: 25%
+    }
+    
+    #conta{
+        position: relative;
+        right: 2%;
+        top: 25%
+    }
+    
+    .menu {position: absolute;
+        top: 0;
+        left: -300px;
+        width: 260px;
+        height: 100vh;
+        background: white;
+        padding: 20px;
+        box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+        transition: left 0.3s ease;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        z-index: 999;
+      }
+      
+      .lista {
+        list-style: none;
+        padding: 0;
+        text-align: center;
+      }
+      
+      .checkbox {
+        position: absolute;
+        width: 90px;
+        height: 100px;
+        opacity: 0;
+        cursor: pointer;
+        z-index: 9999;}
+      
+      
+      .checkbox:checked + .menu {
+        left: 0;
+      }
+      
+      .lista li {
+        margin: 15px 0;
+        line-height: 145px;
+      }
+      
+      .lista a {
+        text-decoration: none;
+        color: #000000;
+        font-size: 25px;
+        font-weight: bold;
+        transition: 0.2s;
+      font-family:  Arial, sans-serif;}
+      
+      
+      .lista a:hover,
+      .lista a.active {
+        color: #53a536;
+      }
+      
+      
+      
+      .menu footer {
+        text-align: center;
+        font-size: 12px;
+        color: #999;
+      }
+      
+      .lista {
+        margin-bottom: 10px;
+      }
+      
+      .lista i {
+        margin: 0 5px;
+        cursor: pointer;
+      }
+      
+      .logo2 {margin-left: 50%;
+      background-color: #3a2df5;
+      width: 38%;}
+      
+      #menu-btn {position: absolute;
+      width: 200px;
+      height: 200px;}
+    
+      
+      .logo {position: absolute;
+      top: 0;
+      right: 0px;
+      width: 180px;
+      height: 90px;
+      padding: 0;
+      display: flex;}
+      
+      .l1 {color: white;
+      margin-left: 25%;
+      margin-top: 15%;
+      font-weight: 600;
+      font-size: 28px;
+      }
+      .asd {display: flex;}
+      
+      .colorib {color: white;
+      margin-top: 30px;
+      margin-left: 30px;}
+      .tela {display: flex;}
+      
+      .item {flex-grow: 1;
+      background-size: cover;
+      background-position: center;
+      background-color: rgba(0, 0, 0, 0.6);
+      background-blend-mode: multiply;
+      transition: 0.4s;}
+      .item:hover {flex-grow: 6;
+      background-color: transparent;}
+      
+      
+      .bloco {
+      width: 100%;
+      height: 10%;
+      position: absolute;
+      top: 0;
+      left: 0;}
+      
+      .face1 {
+          cursor: pointer;}
+          .tt1{
+              cursor: pointer;}
+          .insta1 {
+              cursor: pointer;
+          }
+          .in1 {
+              cursor: pointer;
+          }
+    
+          .icones{
+            display: flex;
+            justify-content: space-between;
+          }
+
+        .rodape{
+        width: 100%;
+        height: 10%;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        background-image: url(footer.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        position: relative;
+      }
+
+      .logof{
+          margin-top: 2.3%;
+      }
+
+      .dados1{
+        margin-top: 7.5%;
+        font-size: 20px;
+      }
+
+      .dados2{
+        margin-top: 15%;
+        margin-left: -100%;
+        font-size: 20px;
+      }
+
+      .linksfooter{
+        text-align: center;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        height: 95%;
+        margin-top: 8.5%;
+      }
+
+      .linksfooter>a>img{
+        width: 100%;
+        height: 95%;
+      }
+
+      .linksfooter>a{
+        width: 50%;
+        height: 45%;
+       
+      }
+    
+/*hiwhafoiuuuuufawifgawfauifg*/
+
+.pagprodutos{
+  background-color:#402951 ;
+  width: 100%;
+  height: 100vh;
+}
+
+.imggrade>img{
+  position: relative;
+  width: 11.8%;
+  height: 11.8%;
+  margin-top: -30%;
+  padding-bottom: 0.4%;
+}
+
+.gradeitens{
+  margin-left: 0.3%;
+  padding-top: 5%;
+  
+}
+
+.produtonome{
+  font-size: 27px;
+  margin-top: -12%;
+  margin-left: 14.8%;
+  font-family: serif;
+}
+
+.produtopreco{
+  margin-top: 1%;
+  margin-left: 18.4%;
+  font-family: serif;
+}
+
+.numero{
+  margin-top: 5%;
+  margin-left: -22.6%;
+  font-size: 51px ;
+  color: #53a536;
+}
+
+.precovista{
+  margin-top: -2.8%;
+  margin-left: -2.8%;
+  color: #53a536;
+  font-weight: bold;
+   font-family: serif;
+}
+
+.cmpr{
+  text-decoration:none;
+  font-size: 36px;
+  color: #53a536;
+  border: #402951 solid 3px;
+  padding: 4%;
+   font-family: serif;
+}
+
+.comprarbtn{
+  text-align: center;
+  width: 10%;
+  height: 68px;
+  background-color: white;
+  margin-left: 40%;
+  margin-top: -2.49%;
+  padding-top: 0.7%;
+  
+}
+
+.imggrade2>img{
+  position: relative;
+  width: 7.8%;
+  height: 7.8%;
+  margin-top: -30%;
+  padding-bottom: 0.4%;
+  margin-left: 2%;
+}
+
